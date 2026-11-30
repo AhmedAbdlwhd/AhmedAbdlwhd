@@ -27,7 +27,7 @@
 | | Project | What it is | My role | Built with |
 |---|---|---|---|---|
 | 📍 | **Sidequest** | iOS & Android app: save places you discover online, then actually go there with close friends | Co-founder · Full-stack (team of 3) | React Native · Expo · Supabase · Mapbox |
-| 💇‍♀️ | **Coiffora** | iOS & Android app: book a salon appointment in seconds | Co-founder · Business, product & engineering | React Native · Expo · Supabase |
+| 💇‍♀️ | **Coiffora** | Beauty & wellness marketplace: connects customers with salons, spas, wellness centres and freelancers for bookings and exposure. Like Grab, for beauty | Co-founder · Business, product & engineering | React Native · Expo · Supabase |
 | 📚 | **Baseirra** | An AI-powered workspace for learning | Founder · Full-stack | Next.js · TypeScript · Supabase · Tailwind |
 | 🔬 | **ILDQCS** | University design project: a multi-sensor station that inspects parts and classifies them PASS / REWORK / SCRAP with explainable AI | Project manager · Software & AI lead | Python · XGBoost · SHAP · ESP32 |
 
