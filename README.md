@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://ahmed.ajxlabs.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=2563EB&center=true&vCenter=true&width=620&lines=I+build+machine-learning+tools+people+can+use.;NLP+%C2%B7+ML+%C2%B7+AI-powered+mobile+%26+web+apps;Currently+building+4+products+%F0%9F%9A%A7" alt="I build machine-learning tools people can use. NLP, ML, AI-powered mobile and web apps. Currently building 4 products." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=2563EB&center=true&vCenter=true&width=620&lines=I+build+AI+products,+from+the+model+to+the+app.;NLP+%C2%B7+ML+%C2%B7+AI-powered+mobile+%26+web+apps;Currently+building+4+products+%F0%9F%9A%A7" alt="I build AI products, from the model to the app. NLP, ML, AI-powered mobile and web apps. Currently building 4 products." />
 </a>
 
 <br />
@@ -27,7 +27,7 @@
 | | Project | What it is | My role | Built with |
 |---|---|---|---|---|
 | 📍 | **Sidequest** | iOS & Android app: save places you discover online, then actually go there with close friends | Co-founder · Full-stack (team of 3) | React Native · Expo · Supabase · Mapbox |
-| 💇‍♀️ | **Coiffora** | Beauty & wellness marketplace: connects customers with salons, spas, wellness centres and freelancers for bookings and exposure. Like Grab, for beauty | Co-founder · Business, product & engineering | React Native · Expo · Supabase |
+| 💇‍♀️ | **Coiffora** | Startup: book a salon appointment in seconds | Co-founder · Business, product & engineering | React Native · Expo · Supabase |
 | 📚 | **Baseirra** | An AI-powered workspace for learning | Founder · Full-stack | Next.js · TypeScript · Supabase · Tailwind |
 | 🔬 | **ILDQCS** | University design project: a multi-sensor station that inspects parts and classifies them PASS / REWORK / SCRAP with explainable AI | Project manager · Software & AI lead | Python · XGBoost · SHAP · ESP32 |
 
