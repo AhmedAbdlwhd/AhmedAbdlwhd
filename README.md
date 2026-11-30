@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2563eb&height=190&section=header&text=Ahmed%20Abdelwahed&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20AI%20%26%20ML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Ahmed Abdelwahed, Aspiring AI & ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2563eb&height=190&section=header&text=Ahmed%20Abdelwahed&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20AI%20and%20ML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Ahmed Abdelwahed, Aspiring AI & ML Engineer" />
 
 <div align="center">
 
