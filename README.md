@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2563eb&height=190&section=header&text=Ahmed%20Abdelwahed&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20AI%20and%20ML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Ahmed Abdelwahed, Aspiring AI & ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2563eb&height=190&section=header&text=Ahmed%20Abdelwahed&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20and%20ML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Ahmed Abdelwahed, AI & ML Engineer" />
 
 <div align="center">
 
@@ -26,8 +26,8 @@
 
 | | Project | What it is | My role | Built with |
 |---|---|---|---|---|
-| 📍 | **Sidequest** | iOS & Android app: save places you discover online, then actually go there with close friends | Founder · Full-stack | React Native · Expo · Supabase · Mapbox |
-| 💇‍♀️ | **Coiffora** | iOS & Android app: book a salon appointment in seconds | Co-founder · Mobile & backend | React Native · Expo · Supabase |
+| 📍 | **Sidequest** | iOS & Android app: save places you discover online, then actually go there with close friends | Co-founder · Full-stack (team of 3) | React Native · Expo · Supabase · Mapbox |
+| 💇‍♀️ | **Coiffora** | iOS & Android app: book a salon appointment in seconds | Co-founder · Business, product & engineering | React Native · Expo · Supabase |
 | 📚 | **Baseirra** | An AI-powered workspace for learning | Founder · Full-stack | Next.js · TypeScript · Supabase · Tailwind |
 | 🔬 | **ILDQCS** | University design project: a multi-sensor station that inspects parts and classifies them PASS / REWORK / SCRAP with explainable AI | Project manager · Software & AI lead | Python · XGBoost · SHAP · ESP32 |
 
