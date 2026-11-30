@@ -35,7 +35,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🎓 [**FAQ Chatbot**](https://github.com/AhmedAbdlwhd/faq-chatbot) | NLP chatbot that answers university FAQs, scores its own confidence and logs questions it can't answer | NLTK · scikit-learn · Streamlit |
+| 🎓 [**FAQ Chatbot**](https://github.com/AhmedAbdlwhd/faq-chatbot) | NLP chatbot for university FAQs. On a held-out test, switching from TF-IDF to sentence embeddings raised accuracy on reworded questions from **35% to 85%**, while still refusing **100%** of off-topic questions | sentence-transformers · scikit-learn · Streamlit |
 | 🌐 [**Language Translation Tool**](https://github.com/AhmedAbdlwhd/language-translation-tool) | Desktop translator (EN/AR/FR) with automatic API fallback and text-to-speech | PyQt6 · REST APIs · pyttsx3 |
 | 📉 [**Unemployment Analysis**](https://github.com/AhmedAbdlwhd/unemployment-analysis) | EDA showing India's unemployment jumping from ~10% to ~25% during the COVID-19 lockdown | pandas · Matplotlib · seaborn |
 | 🌸 [**Iris Classification**](https://github.com/AhmedAbdlwhd/iris-flower-classification) | Leak-free ML pipeline classifying iris species with 93% test accuracy | scikit-learn · pandas |
@@ -48,7 +48,7 @@
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,postgres&theme=dark" alt="Python, PyTorch, scikit-learn, PostgreSQL" /></a>
 
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-1A5E9A?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square) ![Hugging Face](https://img.shields.io/badge/sentence--transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![XGBoost](https://img.shields.io/badge/XGBoost-1A5E9A?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
 **Apps, backend & tools**
 
